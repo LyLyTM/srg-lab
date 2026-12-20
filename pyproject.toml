@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "srg-lab"
+version = "0.1.0"
+description = "Exact small-scale simulation of bases, probes and Weisfeiler-Leman on strongly regular graphs"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["srg_lab"]
